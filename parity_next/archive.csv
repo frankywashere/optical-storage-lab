@@ -1,0 +1,73 @@
+source,mid,profile,mode,regions,width,parity_packets,erased,worst_group,good,groups,complete,exact_bytes,loads
+joint_next/protected.csv,140,baseline,lanes,1,596,18,9,2,9,9,1,632952,2 1 1 2 0 2 1 0 0
+joint_next/protected.csv,140,baseline,fold,1,596,18,9,3,6,6,1,632952,3 1 2 2 0 1
+joint_next/protected.csv,140,baseline,skew,1,596,18,9,3,6,6,1,632952,3 1 2 1 2 0
+joint_next/protected.csv,140,joint,lanes,1,596,18,0,0,9,9,1,632952,0 0 0 0 0 0 0 0 0
+joint_next/protected.csv,140,joint,fold,1,596,18,0,0,6,6,1,632952,0 0 0 0 0 0
+joint_next/protected.csv,140,joint,skew,1,596,18,0,0,6,6,1,632952,0 0 0 0 0 0
+joint_next/protected.csv,141,baseline,lanes,1,596,18,0,0,9,9,1,632952,0 0 0 0 0 0 0 0 0
+joint_next/protected.csv,141,baseline,fold,1,596,18,0,0,6,6,1,632952,0 0 0 0 0 0
+joint_next/protected.csv,141,baseline,skew,1,596,18,0,0,6,6,1,632952,0 0 0 0 0 0
+joint_next/protected.csv,141,joint,lanes,1,596,18,0,0,9,9,1,632952,0 0 0 0 0 0 0 0 0
+joint_next/protected.csv,141,joint,fold,1,596,18,0,0,6,6,1,632952,0 0 0 0 0 0
+joint_next/protected.csv,141,joint,skew,1,596,18,0,0,6,6,1,632952,0 0 0 0 0 0
+joint_next/protected.csv,152,baseline,lanes,1,596,18,256,31,0,9,0,0,21 31 22 31 30 31 30 29 31
+joint_next/protected.csv,152,baseline,fold,1,596,18,256,46,0,6,0,0,37 44 41 45 46 43
+joint_next/protected.csv,152,baseline,skew,1,596,18,256,49,0,6,0,0,39 44 39 42 49 43
+joint_next/protected.csv,152,joint,lanes,1,596,18,0,0,9,9,1,632952,0 0 0 0 0 0 0 0 0
+joint_next/protected.csv,152,joint,fold,1,596,18,0,0,6,6,1,632952,0 0 0 0 0 0
+joint_next/protected.csv,152,joint,skew,1,596,18,0,0,6,6,1,632952,0 0 0 0 0 0
+joint_next/protected.csv,255,baseline,lanes,1,596,18,90,14,0,9,0,0,11 11 6 12 10 11 7 14 8
+joint_next/protected.csv,255,baseline,fold,1,596,18,90,18,0,6,0,0,14 18 11 16 17 14
+joint_next/protected.csv,255,baseline,skew,1,596,18,90,21,0,6,0,0,15 14 14 21 17 9
+joint_next/protected.csv,255,joint,lanes,1,596,18,0,0,9,9,1,632952,0 0 0 0 0 0 0 0 0
+joint_next/protected.csv,255,joint,fold,1,596,18,0,0,6,6,1,632952,0 0 0 0 0 0
+joint_next/protected.csv,255,joint,skew,1,596,18,0,0,6,6,1,632952,0 0 0 0 0 0
+density_next/results/blocks.csv,140,buffered,lanes,1,596,18,3,2,9,9,1,632952,0 1 0 0 2 0 0 0 0
+density_next/results/blocks.csv,140,buffered,fold,1,596,18,3,2,6,6,1,632952,0 2 0 0 1 0
+density_next/results/blocks.csv,140,buffered,skew,1,596,18,3,1,6,6,1,632952,0 1 1 0 0 1
+density_next/results/blocks.csv,141,buffered,lanes,1,596,18,1,1,9,9,1,632952,0 0 0 0 1 0 0 0 0
+density_next/results/blocks.csv,141,buffered,fold,1,596,18,1,1,6,6,1,632952,0 1 0 0 0 0
+density_next/results/blocks.csv,141,buffered,skew,1,596,18,1,1,6,6,1,632952,0 0 1 0 0 0
+density_next/results/blocks.csv,152,buffered,lanes,1,596,18,23,12,6,9,0,421968,0 12 0 0 4 0 0 7 0
+density_next/results/blocks.csv,152,buffered,fold,1,596,18,23,12,4,6,0,421968,0 12 0 0 11 0
+density_next/results/blocks.csv,152,buffered,skew,1,596,18,23,9,4,6,0,421968,2 9 1 5 3 3
+density_next/results/blocks.csv,255,buffered,lanes,1,596,18,8,3,7,9,0,492296,0 2 0 0 3 0 0 3 0
+density_next/results/blocks.csv,255,buffered,fold,1,596,18,8,5,5,6,0,527460,0 3 0 0 5 0
+density_next/results/blocks.csv,255,buffered,skew,1,596,18,8,2,6,6,1,632952,1 0 2 2 2 1
+density_next/results/blocks.csv,275,stress,lanes,1,456,18,0,0,9,9,1,484272,0 0 0 0 0 0 0 0 0
+density_next/results/blocks.csv,275,stress,fold,1,456,18,0,0,6,6,1,484272,0 0 0 0 0 0
+density_next/results/blocks.csv,275,stress,skew,1,456,18,0,0,6,6,1,484272,0 0 0 0 0 0
+density_next/results/blocks.csv,269,stress,lanes,1,456,18,0,0,9,9,1,484272,0 0 0 0 0 0 0 0 0
+density_next/results/blocks.csv,269,stress,fold,1,456,18,0,0,6,6,1,484272,0 0 0 0 0 0
+density_next/results/blocks.csv,269,stress,skew,1,456,18,0,0,6,6,1,484272,0 0 0 0 0 0
+density_next/results/blocks.csv,264,stress,lanes,1,456,18,0,0,9,9,1,484272,0 0 0 0 0 0 0 0 0
+density_next/results/blocks.csv,264,stress,fold,1,456,18,0,0,6,6,1,484272,0 0 0 0 0 0
+density_next/results/blocks.csv,264,stress,skew,1,456,18,0,0,6,6,1,484272,0 0 0 0 0 0
+density_next/results/blocks.csv,256,stress,lanes,1,456,18,0,0,9,9,1,484272,0 0 0 0 0 0 0 0 0
+density_next/results/blocks.csv,256,stress,fold,1,456,18,0,0,6,6,1,484272,0 0 0 0 0 0
+density_next/results/blocks.csv,256,stress,skew,1,456,18,0,0,6,6,1,484272,0 0 0 0 0 0
+density_next/results/woven.csv,140,buffered,lanes,1,596,18,0,0,9,9,1,632952,0 0 0 0 0 0 0 0 0
+density_next/results/woven.csv,140,buffered,fold,1,596,18,0,0,6,6,1,632952,0 0 0 0 0 0
+density_next/results/woven.csv,140,buffered,skew,1,596,18,0,0,6,6,1,632952,0 0 0 0 0 0
+density_next/results/woven.csv,141,buffered,lanes,1,596,18,0,0,9,9,1,632952,0 0 0 0 0 0 0 0 0
+density_next/results/woven.csv,141,buffered,fold,1,596,18,0,0,6,6,1,632952,0 0 0 0 0 0
+density_next/results/woven.csv,141,buffered,skew,1,596,18,0,0,6,6,1,632952,0 0 0 0 0 0
+density_next/results/woven.csv,152,buffered,lanes,1,596,18,0,0,9,9,1,632952,0 0 0 0 0 0 0 0 0
+density_next/results/woven.csv,152,buffered,fold,1,596,18,0,0,6,6,1,632952,0 0 0 0 0 0
+density_next/results/woven.csv,152,buffered,skew,1,596,18,0,0,6,6,1,632952,0 0 0 0 0 0
+density_next/results/woven.csv,255,buffered,lanes,1,596,18,0,0,9,9,1,632952,0 0 0 0 0 0 0 0 0
+density_next/results/woven.csv,255,buffered,fold,1,596,18,0,0,6,6,1,632952,0 0 0 0 0 0
+density_next/results/woven.csv,255,buffered,skew,1,596,18,0,0,6,6,1,632952,0 0 0 0 0 0
+density_next/results/hard170.csv,275,stress,lanes,1,456,18,1,1,9,9,1,484272,0 0 0 0 0 0 0 0 1
+density_next/results/hard170.csv,275,stress,fold,1,456,18,1,1,6,6,1,484272,0 0 1 0 0 0
+density_next/results/hard170.csv,275,stress,skew,1,456,18,1,1,6,6,1,484272,0 1 0 0 0 0
+density_next/results/hard170.csv,269,stress,lanes,1,456,18,1,1,9,9,1,484272,0 0 0 0 0 0 0 1 0
+density_next/results/hard170.csv,269,stress,fold,1,456,18,1,1,6,6,1,484272,0 0 0 0 1 0
+density_next/results/hard170.csv,269,stress,skew,1,456,18,1,1,6,6,1,484272,0 0 0 1 0 0
+density_next/results/hard170.csv,264,stress,lanes,1,456,18,0,0,9,9,1,484272,0 0 0 0 0 0 0 0 0
+density_next/results/hard170.csv,264,stress,fold,1,456,18,0,0,6,6,1,484272,0 0 0 0 0 0
+density_next/results/hard170.csv,264,stress,skew,1,456,18,0,0,6,6,1,484272,0 0 0 0 0 0
+density_next/results/hard170.csv,256,stress,lanes,1,456,18,0,0,9,9,1,484272,0 0 0 0 0 0 0 0 0
+density_next/results/hard170.csv,256,stress,fold,1,456,18,0,0,6,6,1,484272,0 0 0 0 0 0
+density_next/results/hard170.csv,256,stress,skew,1,456,18,0,0,6,6,1,484272,0 0 0 0 0 0

@@ -1,0 +1,4 @@
+slow,passes,read_m_s,relative_scan_rate,layer0,layer1,layer2,layer3,recovered,of,exact_bytes,lost_from_reference,new_vs_reference,union_with_reference,timing_slips,sample_serial_core_seconds,sample_serial_all_seconds,full_disc_serial_core_days
+32,64,0.12015625,1.0,33,27,36,30,126,144,86364,0,0,126,0,23.340156,105.213049,1323.484117
+8,64,0.480625,4.0,30,27,27,18,102,144,69852,24,0,126,0,5.835039,26.440021,330.871029
+32,8,0.12015625,8.0,0,18,0,0,18,144,12168,108,0,126,0,2.91752,13.311183,165.435515

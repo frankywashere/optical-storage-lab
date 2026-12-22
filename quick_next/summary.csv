@@ -1,0 +1,4 @@
+tag,strips,fft_s,fft_median_ms,fft_packets,fft_failed_groups,quick_s,quick_median_ms,quick_packets,quick_failed_groups,speedup,different_mask,different_shift,different_rounds
+lean,80,24.644560,280.060,720,0,6.750277,78.292,720,0,3.651,0,0,0
+verify,80,44.693404,516.077,714,1,12.123395,136.445,718,0,3.687,1,0,0
+combined,160,69.337964,418.879,1434,1,18.873672,109.386,1438,0,3.674,1,0,0

@@ -1,0 +1,50 @@
+progress 1 64 30 180 540 8.1
+progress 0 64 30 180 522 10.8
+progress 3 64 30 180 519 12.1
+progress 2 64 30 180 510 13.4
+progress 1 64 60 180 1074 16.0
+progress 0 64 60 180 1044 21.3
+progress 3 64 60 180 1035 25.1
+progress 2 64 60 180 1018 27.9
+progress 1 64 90 180 1611 27.5
+progress 0 64 90 180 1575 34.7
+progress 3 64 90 180 1548 42.1
+progress 2 64 90 180 1492 47.7
+progress 1 64 120 180 2148 36.9
+progress 0 64 120 180 2087 46.7
+progress 3 64 120 180 2070 54.7
+progress 2 64 120 180 1978 63.4
+progress 1 64 150 180 2682 46.4
+progress 0 64 150 180 2610 60.5
+progress 3 64 150 180 2569 70.9
+progress 2 64 150 180 2455 83.0
+progress 1 64 180 180 3216 56.5
+phase {'layer': 1, 'passes': 64, 'pairs': 180, 'missing': 24, 'max_loss': 2, 'recoverable': np.int64(18), 'train_s': 3.213, 'reader_s': 56.545, 'sensor_s': 166.545, 'elapsed_s': 229.846}
+repair full 1 {'step': -1, 'gaps': 24, 'hardest': 2, 'recoverable': 18}
+assist 1 64 {'step': -1, 'gaps': 24, 'hardest': 2, 'recoverable': 18}
+checked full 3 1 groups 18 of 18
+finished 1 230.05867200001376
+progress 0 64 180 180 3138 72.1
+phase {'layer': 0, 'passes': 64, 'pairs': 180, 'missing': 102, 'max_loss': 7, 'recoverable': np.int64(0), 'train_s': 2.839, 'reader_s': 72.129, 'sensor_s': 165.565, 'elapsed_s': 244.046}
+repair full 0 {'step': -1, 'gaps': 102, 'hardest': 7, 'recoverable': 0}
+progress 3 64 180 180 3076 85.2
+phase {'layer': 3, 'passes': 64, 'pairs': 180, 'missing': 164, 'max_loss': 15, 'recoverable': np.int64(0), 'train_s': 3.407, 'reader_s': 85.218, 'sensor_s': 166.959, 'elapsed_s': 259.069}
+repair full 3 {'step': -1, 'gaps': 164, 'hardest': 15, 'recoverable': 0}
+repair full 0 {'step': 0, 'gaps': 84, 'hardest': 6, 'recoverable': 0}
+repair full 0 {'step': 4, 'gaps': 0, 'hardest': 0, 'recoverable': 18}
+assist 0 64 {'step': 4, 'gaps': 0, 'hardest': 0, 'recoverable': 18}
+checked full 3 0 groups 18 of 18
+finished 0 261.79940766701475
+progress 2 64 180 180 2936 100.8
+phase {'layer': 2, 'passes': 64, 'pairs': 180, 'missing': 304, 'max_loss': 24, 'recoverable': np.int64(0), 'train_s': 3.247, 'reader_s': 100.83, 'sensor_s': 166.428, 'elapsed_s': 274.109}
+repair full 2 {'step': -1, 'gaps': 304, 'hardest': 24, 'recoverable': 0}
+repair full 3 {'step': 0, 'gaps': 152, 'hardest': 14, 'recoverable': 0}
+repair full 3 {'step': 4, 'gaps': 0, 'hardest': 0, 'recoverable': 18}
+assist 3 64 {'step': 4, 'gaps': 0, 'hardest': 0, 'recoverable': 18}
+checked full 3 3 groups 18 of 18
+finished 3 285.7337356249918
+repair full 2 {'step': 0, 'gaps': 222, 'hardest': 16, 'recoverable': 0}
+repair full 2 {'step': 4, 'gaps': 0, 'hardest': 0, 'recoverable': 18}
+assist 2 64 {'step': 4, 'gaps': 0, 'hardest': 0, 'recoverable': 18}
+checked full 3 2 groups 18 of 18
+finished 2 309.2401225839858

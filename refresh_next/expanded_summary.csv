@@ -1,0 +1,4 @@
+scenario,packets,stale,refreshed,retry,update,wrong,clips,slips
+steady,180,180,180,0,20,0,0,0
+ramp,180,44,180,0,20,0,0,0
+step,180,0,180,4,20,0,0,0

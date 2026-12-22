@@ -1,0 +1,4 @@
+layer,passes,phase,missing,worst,groups,elapsed_s
+3,10,0,310,21,0,62.2754
+3,10,4,38,11,15,64.2108
+3,10,7,4,2,18,64.3546

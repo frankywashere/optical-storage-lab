@@ -1,0 +1,13 @@
+stage,pattern,end_pct,strips_per_layer,packets,stale,refresh,retry,retried_strips,wrong,clips,slips
+screen,constant,0,7,252,252,252,252,0,0,0,0
+screen,ramp,1,7,252,252,252,252,0,0,0,0
+screen,ramp,2,7,252,140,252,252,0,0,0,0
+screen,ramp,-2,7,252,150,252,252,0,0,0,0
+screen,step,1,7,252,247,249,252,1,0,0,0
+verify,ramp,3,8,288,109,288,288,0,0,0,0
+verify,ramp,-3,8,288,109,288,288,0,0,0,0
+verify,step,-1,8,288,270,283,288,1,0,0,0
+verify,step,2,8,288,0,0,288,4,0,0,0
+hard,step,-3,4,144,0,0,144,4,0,0,0
+hard,step,5,4,144,0,0,144,4,0,0,0
+hard,step,-5,4,144,0,0,144,4,0,0,0

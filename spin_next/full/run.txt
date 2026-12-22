@@ -1,0 +1,51 @@
+starting 0 10 180
+starting 1 6 180
+starting 2 12 180
+starting 3 10 180
+native 3 10 True
+native 1 6 True
+native 0 10 True
+native 2 12 True
+metal 1 Apple M5 680 616 20495
+metal 3 Apple M5 692 520 20639
+metal 2 Apple M5 692 520 20639
+metal 0 Apple M5 692 520 20639
+read 1 6 48 22.64
+read 2 12 48 24.93
+read 0 10 48 25.08
+read 3 10 48 25.63
+read 1 6 96 52.56
+read 0 10 96 63.66
+read 2 12 96 65.89
+read 3 10 96 70.22
+read 1 6 144 110.24
+read 0 10 144 123.94
+read 2 12 144 126.26
+read 3 10 144 128.88
+GPU time and check time 1 1.5971759585663676 12.393899998161942
+state {'layer': 1, 'passes': 6, 'phase': 0, 'missing': 360, 'worst': 24, 'groups': 0, 'elapsed_s': 137.6054}
+GPU time and check time 0 1.5890787503449246 13.931255579343997
+state {'layer': 0, 'passes': 10, 'phase': 0, 'missing': 452, 'worst': 30, 'groups': 0, 'elapsed_s': 154.4483}
+starting 0 12 93
+GPU time and check time 2 1.5166576248011552 13.21921954624122
+state {'layer': 2, 'passes': 12, 'phase': 0, 'missing': 295, 'worst': 20, 'groups': 0, 'elapsed_s': 156.617}
+state {'layer': 1, 'passes': 6, 'phase': 4, 'missing': 169, 'worst': 19, 'groups': 6, 'elapsed_s': 156.8116}
+GPU time and check time 3 1.6235339582781307 15.002170299936552
+state {'layer': 3, 'passes': 10, 'phase': 0, 'missing': 505, 'worst': 36, 'groups': 0, 'elapsed_s': 158.4266}
+starting 3 12 105
+native 0 12 True
+state {'layer': 2, 'passes': 12, 'phase': 4, 'missing': 1, 'worst': 1, 'groups': 18, 'elapsed_s': 162.1549}
+native 3 12 True
+state {'layer': 1, 'passes': 6, 'phase': 7, 'missing': 108, 'worst': 19, 'groups': 12, 'elapsed_s': 165.5643}
+state {'layer': 1, 'passes': 6, 'phase': 11, 'missing': 108, 'worst': 19, 'groups': 12, 'elapsed_s': 171.6224}
+starting 1 8 37
+native 1 8 True
+read 0 12 60 194.26
+state {'layer': 1, 'passes': 8, 'phase': 0, 'missing': 25, 'worst': 6, 'groups': 15, 'elapsed_s': 196.4686}
+state {'layer': 1, 'passes': 8, 'phase': 4, 'missing': 7, 'worst': 2, 'groups': 18, 'elapsed_s': 196.6512}
+read 3 12 60 198.45
+state {'layer': 0, 'passes': 12, 'phase': 0, 'missing': 156, 'worst': 13, 'groups': 0, 'elapsed_s': 207.8997}
+state {'layer': 0, 'passes': 12, 'phase': 4, 'missing': 0, 'worst': 0, 'groups': 18, 'elapsed_s': 209.6859}
+state {'layer': 3, 'passes': 12, 'phase': 0, 'missing': 171, 'worst': 13, 'groups': 0, 'elapsed_s': 216.3453}
+state {'layer': 3, 'passes': 12, 'phase': 4, 'missing': 0, 'worst': 0, 'groups': 18, 'elapsed_s': 217.8141}
+byte match 8729640

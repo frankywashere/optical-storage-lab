@@ -1,0 +1,5 @@
+run,layer,initial,assisted,revisited_pairs,accepted,worst_group_loss,repaired,groups,verified_bytes,data_visits,pilot_visits,speed,scan_days
+full,0,2788,2788,93,3240,0,0,18,2191968,3972,60,1.1,1.644955
+full,1,2880,3132,37,3233,2,7,18,2153736,2308,40,1.1,0.957925
+full,2,2945,3239,0,3239,1,1,18,2191968,4320,60,1.1,1.786931
+full,3,2735,2735,105,3240,0,0,18,2191968,4020,60,1.1,1.664538

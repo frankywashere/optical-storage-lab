@@ -1,0 +1,5 @@
+time_factor,read_m_s,relative_photons_vs_4,seconds_per_strip,days_per_layout,layer0,layer1,layer2,layer3,exact,user_bytes,gain_over_4,new_vs_4,lost_vs_4,new_cumulative,union,union_bytes
+4,0.96125,1,0.188721,165.43,0,12,6,9,27,18348,0,0,0,27,27,18348
+8,0.480625,2,0.377441,330.87,0,9,12,9,30,20352,3,12,9,12,39,26460
+16,0.2403125,4,0.754883,661.73,7,9,18,12,46,31224,19,25,6,13,52,35304
+32,0.12015625,8,1.509765,1323.46,8,12,21,15,56,38016,29,32,3,10,62,42120

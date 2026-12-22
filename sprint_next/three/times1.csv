@@ -1,0 +1,2 @@
+layer,passes,pairs,missing,max_loss,recoverable,train_s,reader_s,sensor_s,elapsed_s
+1,64,180,24,2,18,3.213,56.545,166.545,229.846

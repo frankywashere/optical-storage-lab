@@ -1,0 +1,41 @@
+example,mode,regions,width,parity_packets,erased,worst_group,good,groups,complete,exact_bytes,loads
+three_adjacent,lanes,1,616,18,9,3,6,9,0,436128,0 0 0 0 0 0 3 3 3
+three_adjacent,fold,1,616,18,9,2,6,6,1,654192,2 2 2 1 1 1
+three_adjacent,skew,1,616,18,9,2,6,6,1,654192,2 2 2 1 1 1
+three_even,lanes,1,616,18,9,3,6,9,0,436128,0 0 0 0 0 0 3 3 3
+three_even,fold,1,616,18,9,3,6,6,1,654192,3 3 3 0 0 0
+three_even,skew,1,616,18,9,3,6,6,1,654192,3 3 3 0 0 0
+four_on_lane,lanes,1,616,18,4,4,8,9,0,581504,4 0 0 0 0 0 0 0 0
+four_on_lane,fold,1,616,18,4,2,6,6,1,654192,2 0 0 2 0 0
+four_on_lane,skew,1,616,18,4,2,6,6,1,654192,2 0 0 2 0 0
+skew_collision,lanes,1,616,18,4,2,9,9,1,654192,2 0 0 0 0 2 0 0 0
+skew_collision,fold,1,616,18,4,2,6,6,1,654192,2 0 2 0 0 0
+skew_collision,skew,1,616,18,4,4,5,6,0,545160,4 0 0 0 0 0
+fold_collision,lanes,1,616,18,4,2,9,9,1,654192,2 0 0 2 0 0 0 0 0
+fold_collision,fold,1,616,18,4,4,5,6,0,545160,4 0 0 0 0 0
+fold_collision,skew,1,616,18,4,2,6,6,1,654192,2 2 0 0 0 0
+two_whole_strips,lanes,1,616,18,18,2,9,9,1,654192,2 2 2 2 2 2 2 2 2
+two_whole_strips,fold,1,616,18,18,3,6,6,1,654192,3 3 3 3 3 3
+two_whole_strips,skew,1,616,18,18,3,6,6,1,654192,3 3 3 3 3 3
+same_triple_twice,lanes,2,616,36,18,3,12,18,0,872256,0 0 0 0 0 0 3 3 3 0 0 0 0 0 0 3 3 3
+same_triple_twice,straight,2,616,36,18,6,6,9,0,872256,0 0 0 0 0 0 6 6 6
+same_triple_twice,pair,2,616,36,18,3,9,9,1,1308384,3 3 3 0 0 0 3 3 3
+same_triple_twice,pair3,2,616,27,18,3,9,9,1,1313928,3 3 3 0 0 0 3 3 3
+shifted_triple,lanes,2,616,36,18,3,12,18,0,872256,0 0 0 0 0 0 3 3 3 0 0 0 3 3 3 0 0 0
+shifted_triple,straight,2,616,36,18,3,9,9,1,1308384,0 0 0 3 3 3 3 3 3
+shifted_triple,pair,2,616,36,18,6,6,9,0,872256,0 0 0 0 0 0 6 6 6
+shifted_triple,pair3,2,616,27,18,6,6,9,0,875952,0 0 0 0 0 0 6 6 6
+one_lane_four,lanes,2,616,36,4,4,17,18,0,1235696,4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+one_lane_four,straight,2,616,36,4,4,9,9,1,1308384,4 0 0 0 0 0 0 0 0
+one_lane_four,pair,2,616,36,4,4,9,9,1,1308384,4 0 0 0 0 0 0 0 0
+one_lane_four,pair3,2,616,27,4,4,8,9,0,1167936,4 0 0 0 0 0 0 0 0
+pooled_collision,lanes,2,616,36,5,3,17,18,0,1235696,3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 0 0
+pooled_collision,straight,2,616,36,5,3,9,9,1,1308384,3 0 0 0 0 0 2 0 0
+pooled_collision,pair,2,616,36,5,5,8,9,0,1163008,5 0 0 0 0 0 0 0 0
+pooled_collision,pair3,2,616,27,5,5,8,9,0,1167936,5 0 0 0 0 0 0 0 0
+two_whole_strips_twice,lanes,2,616,36,36,2,18,18,1,1308384,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+two_whole_strips_twice,straight,2,616,36,36,4,9,9,1,1308384,4 4 4 4 4 4 4 4 4
+two_whole_strips_twice,pair,2,616,36,36,4,9,9,1,1308384,4 4 4 4 4 4 4 4 4
+two_whole_strips_twice,pair3,2,616,27,36,4,0,9,0,0,4 4 4 4 4 4 4 4 4
+repeated_three_regions,lanes,3,616,54,27,3,18,27,0,1308384,0 0 0 0 0 0 3 3 3 0 0 0 0 0 0 3 3 3 0 0 0 0 0 0 3 3 3
+repeated_three_regions,triple,3,616,54,27,2,18,18,1,1962576,2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1

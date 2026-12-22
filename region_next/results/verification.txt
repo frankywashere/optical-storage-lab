@@ -1,0 +1,22 @@
+Projected decimal GB under standard area convention 475.20668304 with separate training neighbours 468.8253162
+Run, first, after rereads, after software retries, groups, verified bytes, scan days
+ideal1 1 1 1 0 0 -
+ideal2 720 720 720 4 484980 -
+ideal3 720 720 720 4 484980 -
+ideal4 720 720 720 4 484980 -
+long3 674 705 705 3 363204 51.33958
+long3-final 674 705 714 4 484980 51.33958
+range4 11758 12852 12852 69 8364312 23.23565
+range4-1 11758 11758 12899 72 8729640 14.08697
+range4-final 11758 12852 12879 72 8729640 23.23565
+range5 11442 12926 12926 72 8729640 8.83633
+range5-1 11442 11442 12799 63 7633656 5.89687
+slow2 345 437 437 0 0 1913.53745
+slow2-final 345 437 441 0 0 1913.53745
+test1 0 0 0 0 0 10.48333
+test2 0 0 0 0 0 10.48333
+test3 146 146 146 0 0 10.48333
+test4 545 545 545 0 0 10.48333
+test5 684 684 684 1 119652 10.48333
+test6 708 708 708 3 363204 10.48333
+Checked all stages, addresses, accepted data against regenerated source, group results and timing calculations.

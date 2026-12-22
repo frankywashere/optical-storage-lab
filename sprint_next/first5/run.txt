@@ -1,0 +1,42 @@
+starting 0 8 180
+starting 1 6 180
+read 1 6 60 35.64
+read 0 8 60 42.67
+read 1 6 120 60.93
+read 0 8 120 71.52
+read 1 6 180 86.41
+state {'layer': 1, 'passes': 6, 'phase': 0, 'missing': 206, 'worst': 15, 'groups': 0, 'elapsed_s': 86.4194}
+state {'layer': 1, 'passes': 6, 'phase': 4, 'missing': 0, 'worst': 0, 'groups': 18, 'elapsed_s': 88.3108}
+starting 2 10 180
+read 0 8 180 104.49
+state {'layer': 0, 'passes': 8, 'phase': 0, 'missing': 704, 'worst': 44, 'groups': 0, 'elapsed_s': 104.4901}
+read 2 10 60 30.59
+state {'layer': 0, 'passes': 8, 'phase': 4, 'missing': 662, 'worst': 43, 'groups': 0, 'elapsed_s': 124.3707}
+read 2 10 120 51.29
+state {'layer': 0, 'passes': 8, 'phase': 7, 'missing': 662, 'worst': 43, 'groups': 0, 'elapsed_s': 140.651}
+state {'layer': 0, 'passes': 8, 'phase': 11, 'missing': 662, 'worst': 43, 'groups': 0, 'elapsed_s': 155.4837}
+starting 0 14 113
+read 2 10 180 70.42
+state {'layer': 2, 'passes': 10, 'phase': 0, 'missing': 585, 'worst': 35, 'groups': 0, 'elapsed_s': 70.4233}
+state {'layer': 2, 'passes': 10, 'phase': 4, 'missing': 534, 'worst': 35, 'groups': 0, 'elapsed_s': 83.1845}
+read 0 14 60 174.8
+state {'layer': 2, 'passes': 10, 'phase': 7, 'missing': 534, 'worst': 35, 'groups': 0, 'elapsed_s': 94.3651}
+state {'layer': 0, 'passes': 14, 'phase': 0, 'missing': 39, 'worst': 3, 'groups': 18, 'elapsed_s': 189.5501}
+starting 3 8 180
+state {'layer': 2, 'passes': 10, 'phase': 11, 'missing': 534, 'worst': 35, 'groups': 0, 'elapsed_s': 109.2314}
+starting 2 16 109
+read 3 8 60 28.56
+read 2 16 60 132.31
+state {'layer': 2, 'passes': 16, 'phase': 0, 'missing': 21, 'worst': 2, 'groups': 18, 'elapsed_s': 151.2237}
+read 3 8 120 54.89
+read 3 8 180 76.27
+state {'layer': 3, 'passes': 8, 'phase': 0, 'missing': 978, 'worst': 61, 'groups': 0, 'elapsed_s': 76.2751}
+state {'layer': 3, 'passes': 8, 'phase': 4, 'missing': 944, 'worst': 59, 'groups': 0, 'elapsed_s': 96.5877}
+state {'layer': 3, 'passes': 8, 'phase': 7, 'missing': 944, 'worst': 59, 'groups': 0, 'elapsed_s': 127.0677}
+state {'layer': 3, 'passes': 8, 'phase': 11, 'missing': 944, 'worst': 59, 'groups': 0, 'elapsed_s': 161.1563}
+starting 3 14 136
+read 3 14 60 188.65
+read 3 14 120 203.38
+state {'layer': 3, 'passes': 14, 'phase': 0, 'missing': 51, 'worst': 5, 'groups': 12, 'elapsed_s': 206.8914}
+state {'layer': 3, 'passes': 14, 'phase': 4, 'missing': 24, 'worst': 3, 'groups': 18, 'elapsed_s': 207.0988}
+elapsed 397.9289513750118

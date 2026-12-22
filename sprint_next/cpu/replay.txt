@@ -1,0 +1,30 @@
+starting 1 6 180
+starting 0 10 180
+starting 2 12 180
+starting 3 10 180
+native 2 12 True
+native 0 10 True
+native 1 6 True
+native 3 10 True
+read 2 12 60 22.52
+read 1 6 60 22.54
+read 0 10 60 23.11
+read 3 10 60 25.01
+read 2 12 120 40.45
+read 0 10 120 41.05
+read 1 6 120 41.15
+read 3 10 120 43.92
+read 1 6 180 59.11
+state {'layer': 1, 'passes': 6, 'phase': 0, 'missing': 206, 'worst': 15, 'groups': 0, 'elapsed_s': 59.1179}
+read 2 12 180 59.34
+state {'layer': 2, 'passes': 12, 'phase': 0, 'missing': 201, 'worst': 15, 'groups': 0, 'elapsed_s': 59.3399}
+read 0 10 180 59.56
+state {'layer': 0, 'passes': 10, 'phase': 0, 'missing': 217, 'worst': 17, 'groups': 0, 'elapsed_s': 59.5665}
+state {'layer': 1, 'passes': 6, 'phase': 4, 'missing': 0, 'worst': 0, 'groups': 18, 'elapsed_s': 60.5863}
+state {'layer': 2, 'passes': 12, 'phase': 4, 'missing': 0, 'worst': 0, 'groups': 18, 'elapsed_s': 60.6316}
+state {'layer': 0, 'passes': 10, 'phase': 4, 'missing': 0, 'worst': 0, 'groups': 18, 'elapsed_s': 60.9668}
+read 3 10 180 62.27
+state {'layer': 3, 'passes': 10, 'phase': 0, 'missing': 310, 'worst': 21, 'groups': 0, 'elapsed_s': 62.2754}
+state {'layer': 3, 'passes': 10, 'phase': 4, 'missing': 38, 'worst': 11, 'groups': 15, 'elapsed_s': 64.2108}
+state {'layer': 3, 'passes': 10, 'phase': 7, 'missing': 4, 'worst': 2, 'groups': 18, 'elapsed_s': 64.3546}
+elapsed 64.88642541697482

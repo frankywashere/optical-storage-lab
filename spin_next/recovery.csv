@@ -1,0 +1,2 @@
+run,initial,assisted,revisited_pairs,accepted,repaired,groups,verified_bytes,data_visits,pilot_visits,mean_reads,worst_group_loss,sha256,speed,scan_days
+full,11348,11894,235,12952,8,72,8729640,14620,220,10.15278,2,801b81eebcbbe670cd0e0c7c0854dd165b3fb63dbc725aaf845be1d4e8cde7ba,1.1,6.05435

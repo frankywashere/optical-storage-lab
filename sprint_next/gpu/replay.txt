@@ -1,0 +1,38 @@
+starting 1 6 180
+starting 0 10 180
+starting 2 12 180
+starting 3 10 180
+native 3 10 True
+native 1 6 True
+native 2 12 True
+metal 3 Apple M5 692 520 20639
+metal 1 Apple M5 680 616 20495
+native 0 10 True
+metal 2 Apple M5 692 520 20639
+metal 0 Apple M5 692 520 20639
+read 1 6 48 16.86
+read 2 12 48 17.16
+read 0 10 48 17.77
+read 3 10 48 18.01
+read 1 6 96 29.12
+read 2 12 96 29.46
+read 0 10 96 30.08
+read 3 10 96 31.42
+read 1 6 144 41.67
+read 2 12 144 42.24
+read 0 10 144 42.86
+read 3 10 144 44.8
+GPU time and check time 1 1.5310991245205514 4.310690626793075
+state {'layer': 1, 'passes': 6, 'phase': 0, 'missing': 206, 'worst': 15, 'groups': 0, 'elapsed_s': 50.8246}
+GPU time and check time 2 1.4271604173118249 4.236826462845784
+state {'layer': 2, 'passes': 12, 'phase': 0, 'missing': 202, 'worst': 16, 'groups': 0, 'elapsed_s': 51.8169}
+GPU time and check time 0 1.3559823333052918 4.278169174387585
+state {'layer': 0, 'passes': 10, 'phase': 0, 'missing': 215, 'worst': 17, 'groups': 0, 'elapsed_s': 52.1766}
+state {'layer': 1, 'passes': 6, 'phase': 4, 'missing': 0, 'worst': 0, 'groups': 18, 'elapsed_s': 52.3164}
+state {'layer': 2, 'passes': 12, 'phase': 4, 'missing': 0, 'worst': 0, 'groups': 18, 'elapsed_s': 52.9984}
+state {'layer': 0, 'passes': 10, 'phase': 4, 'missing': 0, 'worst': 0, 'groups': 18, 'elapsed_s': 53.4565}
+GPU time and check time 3 1.6133210003026761 4.675483925268054
+state {'layer': 3, 'passes': 10, 'phase': 0, 'missing': 311, 'worst': 22, 'groups': 0, 'elapsed_s': 53.8182}
+state {'layer': 3, 'passes': 10, 'phase': 4, 'missing': 34, 'worst': 10, 'groups': 15, 'elapsed_s': 55.69}
+state {'layer': 3, 'passes': 10, 'phase': 7, 'missing': 4, 'worst': 2, 'groups': 18, 'elapsed_s': 55.7992}
+elapsed 56.32566966698505

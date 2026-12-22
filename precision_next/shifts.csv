@@ -1,0 +1,6 @@
+stage,layer,seed,strip,shift,centre,minus2,plus2,minus4,plus4,wrong
+pilot,2,5810152,1,-2,6,6,6,6,6,0
+fresh,0,5820140,2,-9,3,3,3,3,3,0
+fresh,1,5820141,1,4,6,6,6,6,6,0
+fresh,3,5820255,0,-4,6,6,6,6,6,0
+fresh,3,5820255,1,-2,6,6,6,6,6,0

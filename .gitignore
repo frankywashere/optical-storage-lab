@@ -1,0 +1,16 @@
+.DS_Store
+.venv/
+.env*
+__pycache__/
+*.pyc
+*.nbc
+*.nbi
+.pytest_cache/
+.ruff_cache/
+scratch/
+cache/
+*.npy
+*.npz
+*.zip
+*.bin
+*.dylib
